@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: capstone-anmol
+  labels:
+    app.kubernetes.io/part-of: cloudledger-platform
+    owner: anmol
